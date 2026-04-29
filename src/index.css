@@ -1,0 +1,16 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background: #0f0c0c;
+  color: #e4c44d;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}

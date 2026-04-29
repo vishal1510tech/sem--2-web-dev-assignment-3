@@ -1,0 +1,25 @@
+.table-container {
+  margin-top: 20px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #f1f5f9;
+  padding: 12px;
+  font-weight: 600;  /* bold */
+  color: #333;
+}
+
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  color: #222;       /* darker text */
+  font-weight: 500;
+}

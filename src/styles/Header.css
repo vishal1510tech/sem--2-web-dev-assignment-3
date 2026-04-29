@@ -1,0 +1,13 @@
+.header {
+  background-color: #4a90e2;
+  color: white;
+  padding: 18px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.header h2 {
+  margin: 0;
+  font-weight: 700;   /* bold text */
+  letter-spacing: 1px;
+}
