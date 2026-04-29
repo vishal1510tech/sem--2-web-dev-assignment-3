@@ -13,32 +13,18 @@ npm run dev
 
 # Build for production
 npm run build
-```
-
-## Project Structure
-
-```
 src/
 ├── main.jsx               # App entry point
 ├── App.jsx                # Root component — holds all state
 ├── App.css
 ├── index.css
 ├── components/
-│   ├── Header.jsx         # App title & subtitle
-│   ├── StudentTable.jsx   # Table wrapper (sorted by score)
-│   ├── StudentRow.jsx     # Individual student row (reusable)
-│   └── AddStudentForm.jsx # Add new student form
+│   ├── Header.jsx         # App title
+│   ├── StudentTable.jsx   # Table
+│   ├── StudentRow.jsx     # Row
+│   └── AddStudentForm.jsx # Form
 └── styles/
     ├── Header.css
     ├── StudentTable.css
     ├── StudentRow.css
     └── AddStudentForm.css
-```
-
-## Features
-- View all students sorted by score
-- Edit scores inline — UI updates live
-- Pass (≥40) / Fail (<40) badge with color coding
-- Add new students with validation
-- Delete students
-- Stats bar: total, passed, failed, class average
